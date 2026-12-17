@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011835-C726-TwoNinthsIsAWeakDensityJumpForThreeUniformHypergraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4714d9c0e10494fc20e5e4e5e1e8b751550ddcd759c77eac442a6af42ac3f2fa",
+      "source": {
+        "revision": "082657cea2048a87e9482286967874ded5b431c5",
+        "path": "README.md",
+        "sha256": "3e0e925106e50686307139af8c6c831c83ff19da26337d259908832ec76f7464",
+        "authors": [
+          "Rahil Baber",
+          "John Talbot"
+        ],
+        "locator": "Section 3, Open problems, printed page 10 of arXiv version two, first paragraph, last question.",
+        "prior_credit": "Paul Erdős posed the general complete multipartite threshold conjecture and singled out uniformity three in 1971. Rahil Baber and John Talbot asked the fixed three-uniform question explicitly in Section 3."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the density \\(2/9\\) in the weak-jump set \\(A_3\\) for three-uniform hypergraphs?",
+          "title": "Is the density of two ninths a weak jump for three-uniform hypergraphs?",
+          "value": "This decides membership at the balanced complete tripartite threshold, where the tripartite construction provides the non-strict witness."
+        },
+        "zh": {
+          "statement": "密度 \\(2/9\\) 是否属于三均匀超图的弱跳跃集合 \\(A_3\\)？",
+          "title": "九分之二是三均匀超图的弱密度跳跃值吗？",
+          "value": "该命题判定均衡完全三部超图的极限密度是否为弱跳跃。三部构造给出了非严格阈值下的反例。"
+        }
+      }
+    }
+  }
 }
